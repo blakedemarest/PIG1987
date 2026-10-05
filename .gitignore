@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# window-tear runtime logs
+window-tear/logs/
+
+# Playwright browser profiles (cache, cookies, session data)
+.claude/skills/**/browser-profiles/
+**/browser-profiles/**/Cache/
+**/browser-profiles/**/Cache_Data/
+**/browser-profiles/**/Session Storage/
+**/browser-profiles/**/Local Storage/
+**/browser-profiles/**/Cookies
+**/browser-profiles/**/Cookies-journal
+
+# Skill working directories (generated PNGs, temp extractions)
+.claude/skills/**/scratch/
+.claude/skills/**/png/
